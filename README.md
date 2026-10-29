@@ -1,4 +1,4 @@
-# Clinova
+# Clinova - HackRU Maverick Winner
 
 Test-fly a lung cancer trial protocol on virtual patients, then check its operational risk against real ClinicalTrials.gov outcomes.
 
