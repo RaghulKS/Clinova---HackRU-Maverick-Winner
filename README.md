@@ -1,5 +1,7 @@
 # Clinova - HackRU Maverick Winner
 
+[https://devpost.com/software/clinova](url)
+
 Test-fly a lung cancer trial protocol on virtual patients, then check its operational risk against real ClinicalTrials.gov outcomes.
 
 [![CI](https://github.com/RaghulKS/Clinova/actions/workflows/ci.yml/badge.svg)](https://github.com/RaghulKS/Clinova/actions/workflows/ci.yml)
