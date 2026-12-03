@@ -1,6 +1,6 @@
 # Clinova - HackRU Maverick Winner
 
-(url https://devpost.com/software/clinova)
+https://devpost.com/software/clinova
 
 Test-fly a lung cancer trial protocol on virtual patients, then check its operational risk against real ClinicalTrials.gov outcomes.
 
